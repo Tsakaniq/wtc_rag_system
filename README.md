@@ -137,4 +137,4 @@ This project demonstrates a working RAG pipeline with advanced retrieval techniq
 License
 
 This project is intended for educational and experimental use.
-Check individual library licenses for commercial deployment considerations. P.S: Document used are from online sources.
+Check individual library licenses for commercial deployment considerations. P.S: Document used are from online sources.Credit goes to WethinkCode for hosting a session on RAG and how to use it.
